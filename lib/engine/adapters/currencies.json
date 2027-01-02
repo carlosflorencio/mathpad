@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T20:38:07.567Z",
+  "lastUpdated": "2027-01-02T18:48:50.662Z",
   "base": "USD",
   "currencies": [
     {
@@ -12,67 +12,67 @@
       "code": "EUR",
       "symbol": "€",
       "name": "Euro",
-      "rate": 1.0572109717354647
+      "rate": 1.0561379569644906
     },
     {
       "code": "GBP",
       "symbol": "£",
       "name": "British Pound",
-      "rate": 1.269475338537336
+      "rate": 1.2689292521184774
     },
     {
       "code": "JPY",
       "symbol": "¥",
       "name": "Japanese Yen",
-      "rate": 0.0061448290615167865
+      "rate": 0.00614210403842235
     },
     {
       "code": "CAD",
       "symbol": "CA$",
       "name": "Canadian Dollar",
-      "rate": 0.6924464479228337
+      "rate": 0.6921756464920539
     },
     {
       "code": "AUD",
       "symbol": "A$",
       "name": "Australian Dollar",
-      "rate": 0.6479457850802708
+      "rate": 0.6479289921658905
     },
     {
       "code": "CHF",
       "symbol": "CHF",
       "name": "Swiss Franc",
-      "rate": 1.1461804110890663
+      "rate": 1.1452785890167783
     },
     {
       "code": "CNY",
       "symbol": "CNY",
       "name": "Chinese Yuan",
-      "rate": 0.1497836076220684
+      "rate": 0.14971202891238702
     },
     {
       "code": "INR",
       "symbol": "₹",
       "name": "Indian Rupee",
-      "rate": 0.010680670250081379
+      "rate": 0.01067558200177155
     },
     {
       "code": "MXN",
       "symbol": "MX$",
       "name": "Mexican Peso",
-      "rate": 0.04994677671473278
+      "rate": 0.04992907325498763
     },
     {
       "code": "BRL",
       "symbol": "R$",
       "name": "Brazilian Real",
-      "rate": 0.1749095717514045
+      "rate": 0.17490476872604788
     },
     {
       "code": "KRW",
       "symbol": "₩",
       "name": "South Korean Won",
-      "rate": 0.0007520677388013993
+      "rate": 0.0007520015121848008
     }
   ]
 }
